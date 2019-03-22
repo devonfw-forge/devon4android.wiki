@@ -1,5 +1,7 @@
 == Architecture View
 == Guides
+** Getting Started
+
 == Coding
 ** Coding Conventions
 ** Development Tools
